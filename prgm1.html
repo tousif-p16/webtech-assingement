@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume &amp; Bio-Data | Tousif Pasha</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    :root { --purple:#3b2a6b; --gold:#f2b632; --bg:#f6f4fb; --ink:#241b3d; --card:#fff; }
+    body.dark { --bg:#17122b; --ink:#ece8f7; --card:#241d3f; }
+    * { box-sizing:border-box; font-family:"Trebuchet MS", Arial, sans-serif; }
+    body { margin:0; background:var(--bg); color:var(--ink); transition:.3s; }
+    header { background:var(--purple); color:#fff; display:flex;
+             justify-content:space-between; align-items:center; padding:12px 28px; }
+    header h2 { margin:0; font-size:20px; letter-spacing:1px; }
+    nav a { color:#fff; margin-left:20px; padding-bottom:4px; cursor:pointer; }
+    nav a.current, nav a:hover { border-bottom:3px solid var(--gold); }
+    #themeBtn { margin-left:20px; background:var(--gold); border:0; border-radius:20px;
+                padding:6px 14px; font-weight:bold; cursor:pointer; }
+    main { max-width:860px; margin:22px auto; background:var(--card); padding:24px 30px;
+           border-left:6px solid var(--gold); border-radius:8px;
+           box-shadow:0 3px 12px rgba(0,0,0,.15); }
+    h1 { margin-top:0; color:var(--purple); } body.dark h1 { color:var(--gold); }
+    h3.sec { background:var(--purple); color:#fff; padding:6px 12px;
+             border-radius:4px; cursor:pointer; }
+    .panel { padding:4px 10px 10px; }
+    .bar { background:#ddd; border-radius:10px; height:14px; margin:4px 0 10px; }
+    .bar span { display:block; height:100%; width:0; border-radius:10px;
+                background:linear-gradient(90deg,var(--purple),var(--gold)); }
+    table { width:100%; border-collapse:collapse; }
+    th, td { border:1px solid #b9b2d3; padding:8px; text-align:left; }
+    th { background:#e9e4f7; color:var(--purple); width:30%; }
+    #biodata { display:none; }
+    footer { text-align:center; padding:14px; font-size:13px; }
+    @media print { header, footer { display:none; } }
+  </style>
+</head>
+<body>
+<header>
+  <h2>TOUSIF PASHA</h2>
+  <nav>
+    <a id="tabResume" class="current">Resume</a>
+    <a id="tabBio">Bio-Data</a>
+    <button id="themeBtn">Light / Dark</button>
+  </nav>
+</header>
+ 
+<!-- ===== PAGE 1 : RESUME ===== -->
+<main id="resume">
+  <h1>Resume</h1>
+  <p><b>Name:</b> Tousif Pasha | <b>USN:</b> 1KG24CS107 | <b>Class:</b> 5th Sem CSE B<br>
+     <b>Email:</b> tpasha295@gmail.com | <b>Phone:</b> +91 73490 63259</p>
+ 
+  <h3 class="sec">Career Objective</h3>
+  <div class="panel"><p>Computer Science undergraduate who enjoys building full-stack
+  and AI-assisted web applications, looking for an internship where I can apply
+  React, Python and API skills to real products.</p></div>
+ 
+  <h3 class="sec">Education</h3>
+  <div class="panel"><table>
+    <tr><th>Degree</th><td>B.E. Computer Science &amp; Engineering (VTU), 2024 &ndash; 2028</td></tr>
+    <tr><th>Institution</th><td>K.S. School of Engineering and Management, Bengaluru</td></tr>
+  </table></div>
+ 
+  <h3 class="sec">Technical Skills</h3>
+  <div class="panel">
+    React / JavaScript <div class="bar"><span data-level="85"></span></div>
+    HTML &amp; CSS     <div class="bar"><span data-level="90"></span></div>
+    Python / FastAPI   <div class="bar"><span data-level="70"></span></div>
+    C Programming      <div class="bar"><span data-level="75"></span></div>
+  </div>
+ 
+  <h3 class="sec">Projects</h3>
+  <div class="panel"><ul>
+    <li><b>NotesCraft</b> &ndash; AI-powered PDF study tool (FastAPI, ChromaDB, React).</li>
+    <li><b>Smart Study AI</b> &ndash; turns lecture notes into flashcards, summaries and exam plans.</li>
+    <li><b>Folio360</b> &ndash; CSE mini project developed with team NULL SYNDICATE.</li>
+  </ul></div>
+ 
+  <h3 class="sec">Activities</h3>
+  <div class="panel"><ul>
+    <li>Board of Directors member, Leo Club of KSSEM.</li>
+    <li>Anchored and coordinated the club Installation Ceremony.</li>
+  </ul></div>
+</main>
+ 
+<!-- ===== PAGE 2 : BIO-DATA ===== -->
+<main id="biodata">
+  <h1>Bio-Data</h1>
+  <table>
+    <tr><th>Full Name</th><td>Tousif Pasha</td></tr>
+    <tr><th>USN &amp; Class</th><td>1KG24CS107 (5th Sem CSE B)</td></tr>
+    <tr><th>Father's Name</th><td>Mr. Abdul Pasha</td></tr>
+    <tr><th>Date of Birth</th><td>14-03-2006</td></tr>
+    <tr><th>Gender / Nationality</th><td>Male / Indian</td></tr>
+    <tr><th>Languages Known</th><td>English, Hindi, Kannada, Urdu</td></tr>
+    <tr><th>Email ID</th><td>tpasha295@gmail.com</td></tr>
+    <tr><th>Contact Number</th><td>+91 73490 63259</td></tr>
+    <tr><th>Address</th><td>#24, 3rd Cross, Basavanagudi, Bengaluru, Karnataka - 560004, India</td></tr>
+    <tr><th>Hobbies</th><td>Screenwriting, anchoring, web development</td></tr>
+  </table>
+  <h3 class="sec">Declaration</h3>
+  <div class="panel"><p>I declare that the information given above is true to the best
+  of my knowledge.</p>
+  <p><b>Place:</b> Bengaluru<br><b>Date:</b> 13-12-2026<br>
+  <b>Signature:</b> Tousif Pasha</p></div>
+</main>
+<footer>&copy; 2026 Tousif Pasha | <span id="clock"></span></footer>
+ 
+<script>
+$(function () {
+  // tab switching (jQuery)
+  function show(on, off, tab) {
+    $(off).hide(); $(on).fadeIn(400);
+    $("nav a").removeClass("current"); $(tab).addClass("current");
+  }
+  $("#tabResume").click(function () { show("#resume", "#biodata", this); });
+  $("#tabBio").click(function () { show("#biodata", "#resume", this); });
+ 
+  // light / dark theme
+  $("#themeBtn").click(function () { $("body").toggleClass("dark"); });
+ 
+  // accordion headings
+  $("h3.sec").click(function () { $(this).next(".panel").slideToggle(300); });
+ 
+  // animated skill bars
+  $(".bar span").each(function () {
+    $(this).animate({ width: $(this).data("level") + "%" }, 1200);
+  });
+ 
+  // live clock
+  setInterval(function () { $("#clock").text(new Date().toLocaleString()); }, 1000);
+});
+</script>
+</body>
+</html>
